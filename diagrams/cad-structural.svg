@@ -1,0 +1,23 @@
+<svg viewBox="0 0 280 158" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="280" height="158" fill="#0b1324"/>
+  <g stroke="#1e293b" stroke-width="1">
+    <path d="M0 32h280M0 64h280M0 96h280M0 128h280"/>
+    <path d="M40 0v158M80 0v158M120 0v158M160 0v158M200 0v158M240 0v158"/>
+  </g>
+  <g stroke="#5eead4" stroke-width="1.5" stroke-opacity="0.9">
+    <rect x="64" y="34" width="152" height="90"/>
+    <line x1="64" y1="64" x2="216" y2="64"/>
+    <line x1="64" y1="94" x2="216" y2="94"/>
+    <line x1="115" y1="34" x2="115" y2="124"/>
+    <line x1="165" y1="34" x2="165" y2="124"/>
+  </g>
+  <g stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.7">
+    <line x1="64" y1="34" x2="115" y2="64"/>
+    <line x1="165" y1="64" x2="216" y2="94"/>
+    <line x1="115" y1="94" x2="165" y2="124"/>
+  </g>
+  <g fill="#5eead4">
+    <circle cx="64" cy="34" r="3"/><circle cx="115" cy="34" r="3"/><circle cx="165" cy="34" r="3"/><circle cx="216" cy="34" r="3"/>
+    <circle cx="64" cy="124" r="3"/><circle cx="115" cy="124" r="3"/><circle cx="165" cy="124" r="3"/><circle cx="216" cy="124" r="3"/>
+  </g>
+</svg>
